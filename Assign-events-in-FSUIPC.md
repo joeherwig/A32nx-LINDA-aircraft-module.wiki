@@ -3,7 +3,7 @@
 that might come in handy, for instance in case you want to use a potentiometer for the MFD Range or the ADIRS switches instead of multi-position switches.
 
 First enter the `Assignments / Axes` setting within FSUIPC
-![Open axes setup](/img/FSUIPC_1_Axes.png)
+[[/img/FSUIPC_1_Axes.png|Axes menu in FSUIPC]]
 
 1. Then follow move the desired axis (and move back to the start-position of the range)
 2. Click on the `From` button to lock that start-position
