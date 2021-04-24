@@ -3,6 +3,7 @@
 that might come in handy, for instance in case you want to use a potentiometer for the MFD Range or the ADIRS switches instead of multi-position switches.
 
 First enter the `Assignments / Axes` setting within FSUIPC
+
 ![[https://raw.githubusercontent.com/wiki/joeherwig/A32nx-LINDA-aircraft-module/img/FSUIPC_2_move_axes_from.png]]
 
 1. Then follow move the desired axis (and move back to the start-position of the range)
@@ -33,4 +34,3 @@ Remark: The `Up` button means, that the event is only fired, when the value is i
 ![[https://raw.githubusercontent.com/wiki/joeherwig/A32nx-LINDA-aircraft-module/img/FSUIPC_5_assign_range_2.png]]
 
 The same we're doing for the 3rd range and finish by clicking the `OK` button.
-![[https://raw.githubusercontent.com/wiki/joeherwig/A32nx-LINDA-aircraft-module/img/FSUIPC_6_assign_range_3_end.png]]
