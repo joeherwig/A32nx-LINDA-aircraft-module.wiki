@@ -1,6 +1,6 @@
 Welcome to the A32nx-LINDA-aircraft-module wiki!
 
-Within i want to provide you some hints how to use that included functionalities which are mainly
+Here I want to provide you some hints how to use that included functionalities which are mainly
 
 - Mapping of non-simulator-standard-events and functions to LUA functions
 - event-definitions to be able to assing functions directly in FSUIPC
@@ -20,6 +20,8 @@ To install that aircraft module, just [download the A32nx_LINDA_aircraft_module.
 ![Import screenshot 4](https://raw.githubusercontent.com/wiki/joeherwig/A32nx-LINDA-aircraft-module/img/Import_Module_4.png)
 
 ## Assign functions
+
+To work with the included libraries and event-files, just follow the instructions in the [Wiki](https://github.com/joeherwig/A32nx-LINDA-aircraft-module/wiki).
+
 - [Assign in Linda](https://github.com/joeherwig/A32nx-LINDA-aircraft-module/wiki/Assign-in-LINDA)
 - [Assign events in FSUIPC](https://github.com/joeherwig/A32nx-LINDA-aircraft-module/wiki/Assign-events-in-FSUIPC)
-

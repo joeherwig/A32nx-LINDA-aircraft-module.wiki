@@ -2,7 +2,7 @@
 
 * MSFS flight simulator
 * FlyByWireSim A32nx
-* FSUIPC 7.1.0**f** or greater (full version) 
+* FSUIPC 7.1.0 or greater (full version) 
 * [FSUIPC7 WASM Event Module](https://forum.simflight.com/topic/92031-wasm-module-client-api-for-msfs-fsuipc7-now-available-for-developers-and-advanced-users-only/?do=findComment&comment=559948)
   * a A320.hvar file in your WASM module which contains at least all the HVars being referenced in the user.lua
 
