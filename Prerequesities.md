@@ -11,7 +11,8 @@ Otherwise it won't work.
 
 ## Notes on HVARS access
 Currently, HVARS for aircraft are loaded by using files, located in the WASM module folder (in your CommunityFolder), and loaded on a substring match on the filename to the current loaded aircraft.
-For the A32nx it is the A320.hvar file.
+For the A32nx it is the A320.hvar file which is located at 
+> C:\Users\you\AppData\Local\Packages\Microsoft.FlightSimulator_8wekyb3d8bbwe\LocalState\packages\fsuipc-lvar-module
 
 As the development of the A32nx proceeds quite fast, it might be neccesary to add new hvars there.
 
