@@ -28,15 +28,15 @@
      fit-margin-left="0"
      fit-margin-right="0"
      fit-margin-bottom="0"
-     inkscape:zoom="0.70710678"
-     inkscape:cx="251.73001"
-     inkscape:cy="629.32504"
+     inkscape:zoom="0.35355339"
+     inkscape:cx="1145.513"
+     inkscape:cy="1086.116"
      inkscape:window-width="1440"
      inkscape:window-height="847"
      inkscape:window-x="160"
      inkscape:window-y="1072"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g43470-2" />
+     inkscape:current-layer="layer1" />
   <defs
      id="defs2">
     <linearGradient
@@ -66,6 +66,13 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(173.4581,20.187403)">
+    <rect
+       style="fill:#0d1117;fill-opacity:1;stroke:#ffffff;stroke-width:0.061983;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect47323"
+       width="372.54135"
+       height="541.87469"
+       x="-173.46211"
+       y="-18.074747" />
     <image
        width="114.3"
        height="98.425003"
@@ -18633,7 +18640,7 @@ QmCC
        x="-34.28727"
        y="365.17822" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858"
        width="26.717844"
        height="15.934923"
@@ -18641,42 +18648,42 @@ QmCC
        y="197.66457"
        onmousover="alert(&quot;hovering A32nx_OVHD_EXTLTS_&quot;)" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-6"
        width="5.9818506"
        height="15.965767"
        x="9.7734509"
        y="197.63371" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-3"
        width="26.862167"
        height="7.3163567"
        x="15.712715"
        y="197.62532" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-3-2"
        width="11.74072"
        height="8.7235441"
        x="15.722428"
        y="204.90881" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-4"
        width="24.598461"
        height="8.4357586"
        x="-16.896568"
        y="189.24573" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-4-5"
        width="9.6771278"
        height="8.4510221"
        x="7.7018924"
        y="189.23047" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.264583;stroke-miterlimit:4;stroke-dasharray:0.264583, 0.264583;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000425;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-4-3"
        width="25.153273"
        height="8.4374371"
@@ -18798,35 +18805,35 @@ QmCC
        x="153.71367"
        y="150.41681" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-7"
        width="59.427193"
        height="21.467051"
        x="-16.894899"
        y="167.76341" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-7-5"
        width="59.440056"
        height="18.851004"
        x="-16.901327"
        y="148.91884" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.187764;stroke-miterlimit:4;stroke-dasharray:0.187764, 0.187764;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.04967922;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-7-7"
        width="59.416275"
        height="12.013359"
        x="-16.883007"
        y="136.90001" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.187764;stroke-miterlimit:4;stroke-dasharray:0.187764, 0.187764;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.04967922;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-7-7-7"
        width="59.416275"
        height="12.013359"
        x="-16.849693"
        y="125.08146" />
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-7-6"
        width="59.471985"
        height="13.062098"
@@ -18910,7 +18917,7 @@ QmCC
          x="-76.140907"
          y="202.77357">A32nx_OVHD_WNDPRB_</tspan></text>
     <rect
-       style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#303030;fill-opacity:0.32473114;stroke:#ffffff;stroke-width:0.07000434;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-3-2-1"
        width="15.103931"
        height="8.6828794"
@@ -18921,7 +18928,7 @@ QmCC
        d="m -6.9491853,206.75115 -18.7088667,3.74177"
        id="path27798" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.26458333;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stroke-dashoffset:0"
+       style="fill:#0000ff;stroke:#0005f3;stroke-width:0.26458333;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stroke-dashoffset:0;fill-opacity:1"
        d="m 11.198416,193.46786 -33.863048,7.85772"
        id="path27798-4"
        sodipodi:nodetypes="cc" />
