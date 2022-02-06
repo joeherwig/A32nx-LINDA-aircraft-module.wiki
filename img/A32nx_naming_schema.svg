@@ -18617,7 +18617,8 @@ QmCC
        height="15.934923"
        x="-16.944393"
        y="197.66457"
-       onmousover="alert(&quot;hovering A32nx_OVHD_EXTLTS_&quot;)" />
+       onmousover="alert('hovering A32nx_OVHD_EXTLTS_')" />
+       onclick="alert('hovering A32nx_OVHD_EXTLTS_')" 
     <rect
        style="fill:#ffffff;fill-opacity:0.408602;stroke:#e50000;stroke-width:0.26458332;stroke-miterlimit:4;stroke-dasharray:0.26458332,0.26458332;stroke-dashoffset:0;stroke-opacity:1"
        id="rect858-6"
