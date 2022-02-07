@@ -1,5 +1,5 @@
 # Wanna contribute?
-Our Repo is a community repo. It is not only for but also by the community manged.
+Our Repo is a community repo. It is not only for but also by the community managed.
 Your contribution is highly welcome to geht the things done.
 
 # How to contribute?
