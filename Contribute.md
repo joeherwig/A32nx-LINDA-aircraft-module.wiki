@@ -18,7 +18,7 @@ So we decided to identify
         - function eg. on, off, toggle, cycle, inc, dec, auto, brt, dim (lowercase)
 
 The identifiers are combined with an underscore. And should be as short as possible without loosing the ability to get the semantics.
-So for instance instead of `OXYGEN` `OXY` should be enough. The reason for it is that the space for displaying those stuff in LINDA is limited right now.
+So for instance instead of `OXYGEN` it should be enought to be identyfied with `OXY`. The reason for it is that the space for displaying those stuff in LINDA is limited right now.
 
 
 See following examples:
