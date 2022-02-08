@@ -32,7 +32,7 @@ That also reduces the effort you - and the other maintainers of this nice open s
 ### Forward overhead left row
 13. A32nx_OVHD_WIPERL_
 14. A32nx_OVHD_CALLS_
-15. A32nx_OVHD_OXYGEN_
+15. A32nx_OVHD_OXY_
 16. A32nx_OVHD_RCDR_
 17. A32nx_OVHD_GPWS_
 18. A32nx_OVHD_EPWR_
@@ -51,7 +51,28 @@ That also reduces the effort you - and the other maintainers of this nice open s
 29. A32nx_OVHD_AUDIO_
 
 ### Glareshield
-
+30. A32nx_GLSD_FCU_
+31. A32nx_GLSD_EFISL_
+32. A32nx_GLSD_EFISR_ 
+33. A32nx_GLSD_ATTNL_
+34. A32nx_GLSD_ATTNR_
+35. A32nx_GLSD_DIM_
+    
 ### Main panel
+36. A32nx_MPNL_LTCTLL_
+37. A32nx_MPNL_LTCTLR_
+38. A32nx_MPNL_PFDL_
+39. A32nx_MPNL_NDL_
+40. A32nx_MPNL_PFDR_
+41. A32nx_MPNL_NDR_
+42. A32nx_MPNL_ECAM1_
+43. A32nx_MPNL_ECAM2_
+44. A32nx_MPNL_SBYATT_
+45. A32nx_MPNL_DMEVOR_
+46. A32nx_MPNL_LDG_
+47. A32nx_MPNL_ABRK_
+48. A32nx_MPNL_CLOCK_
+49. A32nx_MPNL_CPDLCL_
+50. A32nx_MPNL_CPDLCR_
 
 ### Pedestal
