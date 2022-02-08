@@ -17,7 +17,11 @@ So we decided to identify
       - button/switch (UPPERCASE)
         - function eg. on, off, toggle, cycle, inc, dec, auto, brt, dim (lowercase)
 
-The identifiers are combined with an underscore. See following examples:
+The identifiers are combined with an underscore. And should be as short as possible without loosing the ability to get the semantics.
+So for instance instead of `OXYGEN` `OXY` should be enough. The reason for it is that the space for displaying those stuff in LINDA is limited right now.
+
+
+See following examples:
 
 ![Naming convention](https://raw.githubusercontent.com/wiki/joeherwig/A32nx-LINDA-aircraft-module/img/A32nx_naming_schema.svg)
 
