@@ -5,10 +5,19 @@ Your contribution is highly welcome to geht the things done.
 # How to contribute?
 Easiest entry is you fork the repo and send us your pull request when done and tested.
 
-## Naming schema
-As changing names of variables, events and functions is one of the main pain points for developers and users we want to ensure that the functions, etc. are close to a standardized naming schema.
+## Naming conventions
+As changing names of variables, events and functions is one of the main pain points for developers and users we want to ensure that the functions, etcare close to a standardized naming schema.
 
 That also reduces the effort you - and the other maintainers of this nice open source freeware module need to spent for instance on PRs.
+
+So we decided to identify 
+- aircraft 
+  - panel (UPPERCASE)
+    - subpanel (UPPERCASE)
+      - button/switch (UPPERCASE)
+        - function eg. on, off, toggle, cycle, inc, dec, auto, brt, dim (lowercase)
+
+The identifiers are combined with an underscore. See following examples:
 
 ![Naming convention](https://raw.githubusercontent.com/wiki/joeherwig/A32nx-LINDA-aircraft-module/img/A32nx_naming_schema.svg)
 
