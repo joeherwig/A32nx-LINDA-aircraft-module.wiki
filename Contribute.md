@@ -5,7 +5,7 @@ Your contribution is highly welcome to geht the things done.
 # How to contribute?
 Easiest entry is you fork the repo and send us your pull request when done and tested.
 
-## Naming scheme
+## Naming schema
 As changing names of variables, events and functions is one of the main pain points for developers and users we want to ensure that the functions, etc. are close to a standardized naming schema.
 
 That also reduces the effort you - and the other maintainers of this nice open source freeware module need to spent for instance on PRs.
