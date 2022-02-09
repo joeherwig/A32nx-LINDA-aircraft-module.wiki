@@ -15,10 +15,10 @@ So we decided to identify
   - panel (UPPERCASE)
     - subpanel (UPPERCASE)
       - button/switch (UPPERCASE)
-        - function eg. on, off, toggle, cycle, inc, dec, auto, brt, dim (lowercase)
+        - action eg. on, off, toggle, cycle, inc, dec, auto, brt, dim (lowercase)
 
 The identifiers are combined with an underscore. And should be as short as possible without loosing the ability to get the semantics.
-So for instance instead of `OXYGEN` it should be enought to be identyfied with `OXY`. The reason for it is that the space for displaying those stuff in LINDA is limited right now.
+So for instance instead of `OXYGEN` it should be enough to be identified with `OXY`. The reason for it is that the space for displaying functions in LINDA is limited.
 
 
 See following examples:
@@ -26,7 +26,6 @@ See following examples:
 ![Naming convention](https://raw.githubusercontent.com/wiki/joeherwig/A32nx-LINDA-aircraft-module/img/A32nx_naming_schema.svg)
 
 ### Rear overhead
-
 
 ### Forward overhead center row
 1. A32nx_OVHD_EXTLT_
@@ -95,6 +94,15 @@ See following examples:
 54. A32nx_PED_COMR_
 55. A32nx_PED_INTLTL_
 56. A32nx_PED_INTLTR_
-57. A32nx_PED_
+57. A32nx_PED_RDR_
 58. A32nx_PED_XPDR_
-59. A32nx_PED_
+59. A32nx_PED_SWCTH_
+60. A32nx_PED_ECAM_
+61. A32NX_PED_THROT_
+62. A32nx_PED_ENG_
+63. A32nx_PED_SBRK_
+64. A32nx_PED_FLAP_
+65. A32nx_PED_CDOOR_
+66. A32nx_PED_RTRIM_
+67. A32nx_PED_PBRK_
+68. A32nx_PED_EGEAR_
