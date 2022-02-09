@@ -1,6 +1,6 @@
 # Wanna contribute?
 Our Repo is a community repo. It is not only for but also by the community managed.
-Your contribution is highly welcome to geht the things done.
+Your contribution is highly welcome to get things done.
 
 # How to contribute?
 Easiest entry is you fork the repo and send us your pull request when done and tested.
