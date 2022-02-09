@@ -89,3 +89,12 @@ See following examples:
 50. A32nx_MPNL_CPDLCR_
 
 ### Pedestal
+51. A32nx_PED_MCDUL_
+52. A32nx_PED_MCDUR_
+53. A32nx_PED_COML_
+54. A32nx_PED_COMR_
+55. A32nx_PED_INTLTL_
+56. A32nx_PED_INTLTR_
+57. A32nx_PED_
+58. A32nx_PED_XPDR_
+59. A32nx_PED_
