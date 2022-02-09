@@ -5,8 +5,11 @@ Your contribution is highly welcome to geht the things done.
 # How to contribute?
 Easiest entry is you fork the repo and send us your pull request when done and tested.
 
-## Naming conventions
-As changing names of variables, events and functions is one of the main pain points for developers and users we want to ensure that the functions, etcare close to a standardized naming schema.
+# Available Resources
+LINDA uses FSUIPC7 for MSFS for all communication between the module and the aircraft running on MSFS. Functions should follow the naming conventions below. Full use should be made of Lvars (totally over 1200) and FSUIPC Offsets (list in FSUIPC7 documentation) for reading and setting values together FSUIPC Control, Hvar and .EVT events. It is recommended that, for general user purposes, use of MobiFlight events should be avoided.
+
+# Naming conventions
+As changing names of variables, events and functions is one of the main pain points for developers and users we want to ensure that the functions, etc close to a standardized naming schema.
 
 That also reduces the effort you - and the other maintainers of this nice open source freeware module need to spent for instance on PRs.
 
