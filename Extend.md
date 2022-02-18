@@ -1,8 +1,8 @@
-# You want to extend it?
+# Do you want to extend it?
 
 ## Contribute
 Doing such a project alone is quite time consuming and will force everybody to wait to get more features into or bugs fixed.
-That's why i invite you to contribute. Just fork the repo, make your changes and send me a PR.
+That's why I invite you to contribute. Just fork the repo, make your changes and send me a PR.
 
 ## Sources
 
