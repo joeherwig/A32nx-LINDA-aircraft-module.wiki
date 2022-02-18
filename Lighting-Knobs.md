@@ -1,4 +1,3 @@
-# Lighting knobs 
 It had been requested to have the lighing dimmers available for analog axes as in the real aircraft.
 
 So i started investigating and found a solution that is quite flexible and using the MSFS vars as described in https://docs.flybywiresim.com/pilots-corner/a32nx-briefing/a32nx_api/?h=potentiometer#instrument-lighting-control-panel
