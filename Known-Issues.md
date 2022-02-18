@@ -2,7 +2,7 @@ The FlyByWire A32NX aircraft is a _work in progress_ with improvements being add
 
 Known issues are:
 
-* The Landing Lights are not fully animated and when the Landing Light functions are used the LDG LT caption on the upper ECAM display. Operating the Landing Light switch with the mouse work correctly.
+* The Landing Lights are not fully animated and when the Landing Light functions are used the LDG LT caption on the upper ECAM display. Operating the Landing Light switch with the mouse works correctly.
 * The TCAS Power Switch is not currently working using the assigned functions.
 
 Updated 18 Feb 2022
